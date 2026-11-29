@@ -4,7 +4,7 @@ This file tracks Aaron's evolving job preferences, playstyle, and current conten
 
 ## Current Combat Job Levels
 
-Roster snapshot from **2026-11-14**, updated with confirmed **2026-11-17** levels for GNB and RPR:
+Roster screenshot from **2026-11-28**. Item levels are last confirmed 2026-11-17, not new readings:
 
 ### Tanks
 - Paladin — **63**
@@ -14,8 +14,8 @@ Roster snapshot from **2026-11-14**, updated with confirmed **2026-11-17** level
 
 ### Healers
 - Conjurer — **9**
-- Scholar — **60**
-- Astrologian — **63**
+- Scholar — **62**
+- Astrologian — **64**
 - Sage — **70**
 
 ### Melee DPS
@@ -23,7 +23,7 @@ Roster snapshot from **2026-11-14**, updated with confirmed **2026-11-17** level
 - Lancer — **0**
 - Ninja — **90** (job boost)
 - Samurai — **63**
-- Reaper — **72** (i365)
+- Reaper — **74** (last known i365)
 - Viper — **0**
 - Beastmaster — **0** (as displayed in the supplied character screen)
 
@@ -34,7 +34,7 @@ Roster snapshot from **2026-11-14**, updated with confirmed **2026-11-17** level
 
 ### Magical Ranged DPS
 - Thaumaturge — **4**
-- Summoner — **60**
+- Summoner — **62**
 - Red Mage — **50**
 - Pictomancer — **0**
 - Blue Mage — **0**
@@ -139,14 +139,15 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 
 #### Scholar
 
-- Current level: **60**.
+- Current level: **62**.
+- November 19: returned to Scholar, currently enjoying it more than AST; appreciates both proactive mitigation and reactive recovery.
 - Established favorite healer.
 - Enjoys proactive shields, mitigation, planning, and tactical payoff.
 - Scratches an "engineer" / encounter-solving itch.
 
 #### Astrologian
 
-- Current level: **63**.
+- Current level: **64**.
 - Established favorite healer.
 - Enjoys HoTs, buffs, dynamic healing, and clutch recovery situations.
 - Healing is memorable because messy pulls create stories rather than just rotations.
@@ -154,12 +155,12 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 #### Sage
 
 - Current level: **70**.
-- Unlocked and at level **70**; hands-on detailed verdict not yet reported.
+- Unlocked and at level **70**; initial job quest felt overly button-heavy and difficult to heal through. Plans to revisit with better gear.
 - Expected appeal: aggressive barrier healing, mobility, lasers, planning, and a more active presentation of the things Aaron enjoys about SCH.
 
 ### Future Jobs of Interest
 
-- **Reaper** — now unlocked and level **72**, i365; loves its priority/burst feel, avoiding rote 1-2-3 combos, visual impact and heavy attacks; ranks close to Samurai. Plans to revisit Omega raids as RPR.
+- **Reaper** — now unlocked and level **74**, last known i365; loves its priority/burst feel, avoiding rote 1-2-3 combos, visual impact and heavy attacks; ranks close to Samurai. Recently favored as an active MSQ/DPS job; plans to revisit Omega raids as RPR.
 - **Viper** — expected to fit the desire for fast, close, continuous combat without NIN's mudra friction.
 - **Pictomancer** — curiosity remains; must pass the "oomph" test rather than feel like weak audiovisual pixie dust.
 
