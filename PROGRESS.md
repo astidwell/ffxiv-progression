@@ -5,11 +5,11 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 ## Main Scenario
 
 - **Current era:** Post-Stormblood (4.x), after completing base Stormblood (4.0)
-- **Current MSQ:** 4.3 entry (Under the Moonlight), reported 2026-11-25 after `Rise of a New Sun`; exact next quest acceptance not confirmed.
-- **Last progression check-in:** 2026-11-25 (America/Chicago; exact message timestamp unavailable).
-- **Cumulative playtime:** **20 days, 20 hours, 18 minutes (500h 18m)**, screenshot 2026-11-14. **+13h 39m** logged in since 2026-11-10 (486h 39m); includes possible AFK, leveling and optional content.
-- **Last character/gear check-in:** 2026-11-17 — Reaper level 72, i365; Gunbreaker level 72, i400.
-- **Patch status:** Stormblood 4.0–4.2 complete; entering 4.3.
+- **Current MSQ:** `Under the Moonlight` (final quest of patch 4.3), reported 2026-11-28; completion not confirmed.
+- **Last progression check-in:** 2026-11-28 (America/Chicago; exact message timestamp unavailable).
+- **Cumulative playtime:** **22 days, 2 hours, 11 minutes (530h 11m)**, screenshot 2026-11-28; **+29h 53m** since 2026-11-14 (500h 18m); includes possible AFK and side content.
+- **Last character/gear check-in:** 2026-11-28 roster: RPR 74, GNB 72, SCH/SMN 62, AST 64; last confirmed item levels remain RPR i365 and GNB i400 (2026-11-17).
+- **Patch status:** Stormblood 4.0–4.2 complete; final 4.3 quest current.
 - **Base Heavensward (3.0):** Complete
 - **Dragonsong War resolution:** Complete
 - **Post-Heavensward:** Complete
@@ -22,7 +22,8 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Omega: Deltascape (O1–O4) normal:** Complete, reported 2026-11-10.
 - **Omega: Sigmascape and Alphascape normal:** Complete, confirmed 2026-11-17.
 - **Return to Ivalice and Shadow of Mhach:** All three raids in each series complete, confirmed 2026-11-17.
-- **Four Lords:** Hells' Lid, The Jade Stoa and The Swallow's Compass complete, confirmed 2026-11-25.
+- **Four Lords:** Entire normal series reported complete 2026-11-28; Hells' Lid, The Jade Stoa and The Swallow's Compass individually confirmed 2026-11-25; final two trials not separately evidenced.
+- **Castrum Fluminis (Tsukuyomi):** Complete, confirmed 2026-11-28.
 
 - **Alexander normal raid series:** Complete
 - **Shisui of the Violet Tides:** Completed, reported 2026-10-24.
@@ -91,8 +92,8 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Log:** `PROGRESSION_LOG.md`, started 2026-10-22; timestamps use America/Chicago.
 - **Goal:** Catch up for Evercold in January 2027; calibrate the forecast from periodic check-ins.
 - **Baseline:** Kugane, offered MSQ `Where the Streets Are Paved with Koban`; GNB 65 / i270. No measured active-playtime rate yet.
-- **Latest checkpoint:** 2026-11-25 — entering 4.3; Hells' Lid, The Jade Stoa and The Swallow's Compass cleared. No new gear or playtime reading.
-- **Latest reaction:** Stormblood praised for cinematic presentation, though Heavensward is still slightly preferred overall; Deltascape cleared.
+- **Latest checkpoint:** 2026-11-28 — `Under the Moonlight`; Tsukuyomi cleared; Four Lords reported done; 530h 11m playtime.
+- **Latest reaction:** Yotsuyu's arc and Tsukuyomi brought Stormblood very close to Heavensward in preference; Shadowbringers is a blind playthrough.
 
 ## Update Rules
 
@@ -137,3 +138,13 @@ Only write changes back to this file when Aaron explicitly asks to **save, log, 
 - **Next combat priorities:** Continue 4.3 MSQ; Castrum Fluminis clear not yet reported. Next Four Lords installment is in 4.4 (`The Fire-bird Down Below` → Hells' Kier). Omega, Return to Ivalice and Shadow of Mhach remain complete.
 - **Other updates:** On 2026-11-19 Aaron reported returning to Scholar over Astrologian while Sage remains undergeared; no new levels or item levels supplied. No new cumulative playtime reading; retain 500h 18m as of 2026-11-14.
 - **Strategy:** No required optional-combat detour identified at this checkpoint; continue MSQ. Precious Reclamation remains deferred in BACKLOG.md.
+
+## 2026-11-28 — Under the Moonlight checkpoint
+
+- **Date:** 2026-11-28, America/Chicago; exact check-in time unavailable.
+- **MSQ:** `Under the Moonlight` (final quest of patch 4.3), current; completion not yet confirmed. Castrum Fluminis (Tsukuyomi) cleared.
+- **Four Lords:** User reports entire series done; record as reported (both dungeons and three normal trials), individual final two trial clears not separately evidenced. Earlier three clears confirmed November 25. No Extreme clears inferred.
+- **Playtime:** Screenshot confirms 22d 2h 11m = 530h 11m; +29h 53m since November 14 (500h 18m), over 14 calendar days. Logged-in time includes possible AFK and optional content; not active MSQ time.
+- **Roster:** PLD 63, WAR 57, DRK 63, GNB 72, CNJ 9, SCH 62, AST 64, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 74, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 62, RDM 50, PCT 0, BLU 0. Changes since November 17: RPR +2, SCH/SMN +2 shared Arcanist levels, AST +1. No new item levels supplied.
+- **Reaction:** Tsukuyomi fight was great; Yotsuyu's tragic arc brought Stormblood very close to Heavensward in preference. Entering Shadowbringers completely blind; preserve spoiler boundary strictly.
+- **Strategy:** Continue remaining Stormblood MSQ; no confirmed outstanding priority optional combat chain. No revised catch-up forecast from mixed logged-in time alone.
