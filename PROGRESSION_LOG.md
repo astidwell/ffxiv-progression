@@ -133,3 +133,13 @@ This chronological log tracks Aaron's reported progression toward catching up fo
 - **Next combat priorities:** Continue 4.3 MSQ; Castrum Fluminis clear not yet reported. Next Four Lords installment is in 4.4 (`The Fire-bird Down Below` → Hells' Kier). Omega, Return to Ivalice and Shadow of Mhach remain complete.
 - **Other updates:** On 2026-11-19 Aaron reported returning to Scholar over Astrologian while Sage remains undergeared; no new levels or item levels supplied. No new cumulative playtime reading; retain 500h 18m as of 2026-11-14.
 - **Strategy:** No required optional-combat detour identified at this checkpoint; continue MSQ. Precious Reclamation remains deferred in BACKLOG.md.
+
+## 2026-11-28 — Under the Moonlight checkpoint
+
+- **Date:** 2026-11-28, America/Chicago; exact check-in time unavailable.
+- **MSQ:** `Under the Moonlight` (final quest of patch 4.3), current; completion not yet confirmed. Castrum Fluminis (Tsukuyomi) cleared.
+- **Four Lords:** User reports entire series done; record as reported (both dungeons and three normal trials), individual final two trial clears not separately evidenced. Earlier three clears confirmed November 25. No Extreme clears inferred.
+- **Playtime:** Screenshot confirms 22d 2h 11m = 530h 11m; +29h 53m since November 14 (500h 18m), over 14 calendar days. Logged-in time includes possible AFK and optional content; not active MSQ time.
+- **Roster:** PLD 63, WAR 57, DRK 63, GNB 72, CNJ 9, SCH 62, AST 64, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 74, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 62, RDM 50, PCT 0, BLU 0. Changes since November 17: RPR +2, SCH/SMN +2 shared Arcanist levels, AST +1. No new item levels supplied.
+- **Reaction:** Tsukuyomi fight was great; Yotsuyu's tragic arc brought Stormblood very close to Heavensward in preference. Entering Shadowbringers completely blind; preserve spoiler boundary strictly.
+- **Strategy:** Continue remaining Stormblood MSQ; no confirmed outstanding priority optional combat chain. No revised catch-up forecast from mixed logged-in time alone.
