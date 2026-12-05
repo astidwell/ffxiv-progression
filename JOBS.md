@@ -4,7 +4,7 @@ This file tracks Aaron's evolving job preferences, playstyle, and current conten
 
 ## Current Combat Job Levels
 
-Roster screenshot from **2026-11-28**. Item levels are last confirmed 2026-11-17, not new readings:
+Roster screenshot from **2026-12-05**. Item levels are last confirmed 2026-11-17, not new readings:
 
 ### Tanks
 - Paladin — **63**
@@ -15,7 +15,7 @@ Roster screenshot from **2026-11-28**. Item levels are last confirmed 2026-11-17
 ### Healers
 - Conjurer — **9**
 - Scholar — **62**
-- Astrologian — **64**
+- Astrologian — **65**
 - Sage — **70**
 
 ### Melee DPS
@@ -36,7 +36,7 @@ Roster screenshot from **2026-11-28**. Item levels are last confirmed 2026-11-17
 - Thaumaturge — **4**
 - Summoner — **62**
 - Red Mage — **50**
-- Pictomancer — **0**
+- Pictomancer — **80**
 - Blue Mage — **0**
 
 ## Core Playstyle
@@ -72,6 +72,7 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 - Enjoys the heavy greatsword feel, strong job fantasy, and the sense that every attack has weight.
 - Described tanking as feeling like **"DPS with better defense."**
 - DRK has worked especially well as an MSQ job.
+- 2026-12-05: Shadowbringers opening cinematic renewed interest in bringing DRK into the rotation; still level 63, no permanent main switch confirmed.
 
 #### Gunbreaker
 
@@ -147,7 +148,7 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 
 #### Astrologian
 
-- Current level: **64**.
+- Current level: **65**.
 - Established favorite healer.
 - Enjoys HoTs, buffs, dynamic healing, and clutch recovery situations.
 - Healing is memorable because messy pulls create stories rather than just rotations.
@@ -162,9 +163,11 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 
 - **Reaper** — now unlocked and level **74**, last known i365; loves its priority/burst feel, avoiding rote 1-2-3 combos, visual impact and heavy attacks; ranks close to Samurai. Recently favored as an active MSQ/DPS job; plans to revisit Omega raids as RPR.
 - **Viper** — expected to fit the desire for fast, close, continuous combat without NIN's mudra friction.
-- **Pictomancer** — curiosity remains; must pass the "oomph" test rather than feel like weak audiovisual pixie dust.
+- **Pictomancer** — unlocked, level **80**; leading caster candidate after enjoying The Burn on 2026-11-29. Strong audiovisual payoff and subtractive combo; dislikes long motif casts and paintbrush/easel aesthetic. SMN is a hard no; RDM remains meh; BLM possible later.
 
 ## Jobs That Did Not Click
+
+- **Summoner:** Explicit hard no (2026-11-29); level 62 shared with Scholar.
 
 ### Red Mage
 
