@@ -143,3 +143,12 @@ This chronological log tracks Aaron's reported progression toward catching up fo
 - **Roster:** PLD 63, WAR 57, DRK 63, GNB 72, CNJ 9, SCH 62, AST 64, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 74, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 62, RDM 50, PCT 0, BLU 0. Changes since November 17: RPR +2, SCH/SMN +2 shared Arcanist levels, AST +1. No new item levels supplied.
 - **Reaction:** Tsukuyomi fight was great; Yotsuyu's tragic arc brought Stormblood very close to Heavensward in preference. Entering Shadowbringers completely blind; preserve spoiler boundary strictly.
 - **Strategy:** Continue remaining Stormblood MSQ; no confirmed outstanding priority optional combat chain. No revised catch-up forecast from mixed logged-in time alone.
+
+## 2026-12-05 — Stormblood complete / Shadowbringers begins
+
+- **Date:** 2026-12-05, America/Chicago; exact check-in time unavailable.
+- **MSQ:** `A Requiem for Heroes` complete by progression to `The Syrcus Trench`, next quest, level 70, patch 5.0. The Ghimlyt Dark cleared by MSQ progression. No later quest completion claimed.
+- **Playtime:** Screenshot confirms 23d 3h 46m = 555h 46m; +25h 35m since 2026-11-28 (530h 11m), over seven calendar days. Logged-in time includes possible AFK and side content; not isolated MSQ time.
+- **Roster:** PLD 63, WAR 57, DRK 63, GNB 72, CNJ 9, SCH 62, AST 65, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 74, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 62, RDM 50, PCT 80, BLU 0. GNB equipped; no new reliable item level. AST +1; PCT unlocked at 80 since prior snapshot.
+- **Preferences/reaction:** PCT leading caster candidate after The Burn, with motif and weapon aesthetic reservations; SMN hard no. Ishgard feels like home. Shadowbringers cinematic renewed DRK interest and excitement about Thancred's GNB appearance. Blind playthrough, strict spoiler boundary.
+- **Cleanup:** No major outstanding normal raid/alliance raid series identified. Verify Kugane Castle, Pharos Sirius (Hard), The Great Hunt clear status; Kugane Ohashi elective, Binding Coil and Precious Reclamation deferred. Continue MSQ; later complete one Shadowbringers role quest chain as required. No revised forecast from mixed logged-in time alone.
