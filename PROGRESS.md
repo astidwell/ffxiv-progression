@@ -4,18 +4,22 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 
 ## Main Scenario
 
-- **Current era:** Post-Stormblood (4.x), after completing base Stormblood (4.0)
-- **Current MSQ:** `Under the Moonlight` (final quest of patch 4.3), reported 2026-11-28; completion not confirmed.
-- **Last progression check-in:** 2026-11-28 (America/Chicago; exact message timestamp unavailable).
-- **Cumulative playtime:** **22 days, 2 hours, 11 minutes (530h 11m)**, screenshot 2026-11-28; **+29h 53m** since 2026-11-14 (500h 18m); includes possible AFK and side content.
-- **Last character/gear check-in:** 2026-11-28 roster: RPR 74, GNB 72, SCH/SMN 62, AST 64; last confirmed item levels remain RPR i365 and GNB i400 (2026-11-17).
-- **Patch status:** Stormblood 4.0–4.2 complete; final 4.3 quest current.
+- **Current era:** Shadowbringers (5.0), opening quest
+- **Current MSQ:** `The Syrcus Trench` (level 70), next quest reported 2026-12-05; not yet completed.
+- **Last progression check-in:** 2026-12-05 (America/Chicago; exact check-in time unavailable).
+- **Cumulative playtime:** **23 days, 3 hours, 46 minutes (555h 46m)**, screenshot 2026-12-05; +25h 35m since 2026-11-28; includes possible AFK and side content.
+- **Last character/gear check-in:** 2026-12-05: GNB 72 equipped, RPR 74, AST 65, PCT 80; last confirmed item levels GNB i400 and RPR i365 (2026-11-17), no new reliable item level reading.
+- **Patch status:** Stormblood 4.0–4.56 complete; Shadowbringers 5.0 beginning.
 - **Base Heavensward (3.0):** Complete
 - **Dragonsong War resolution:** Complete
 - **Post-Heavensward:** Complete
 - **Stormblood:** Base 4.0 MSQ complete, reported 2026-11-07.
 
 ## Major Duties / Side Content
+
+- **Crystal Tower trilogy:** Complete per prior user progression reports.
+- **The Ghimlyt Dark:** MSQ prerequisite cleared by progression to 5.0.
+- **2026-12-05 cleanup audit:** No outstanding major normal raid/alliance raid series identified. Kugane Castle, Pharos Sirius (Hard), and The Great Hunt clear status remain unverified; Kugane Ohashi elective; Binding Coil deferred. Precious Reclamation remains deferred.
 
 ### Completed
 
@@ -57,7 +61,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Gold Saucer:** Recently visited for the first time; major side-content rabbit hole discovered.
 - Current housing interest includes decorating, useful furnishings, glamour-adjacent utility, and creating a strong apartment aesthetic.
 
-## Current Visible Optional Quest Journal (2026-11-10)
+## Historical Optional Quest Journal (2026-11-10; not current)
 
 - `The Anomaly` — accepted; objective **Speak with Cid in Gridania** (Omega story follow-up).
 - `The Darkness Below` — **MSQ**, not optional; objective **Report to Arenvald**, ready to turn in (not confirmed complete).
@@ -92,8 +96,8 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Log:** `PROGRESSION_LOG.md`, started 2026-10-22; timestamps use America/Chicago.
 - **Goal:** Catch up for Evercold in January 2027; calibrate the forecast from periodic check-ins.
 - **Baseline:** Kugane, offered MSQ `Where the Streets Are Paved with Koban`; GNB 65 / i270. No measured active-playtime rate yet.
-- **Latest checkpoint:** 2026-11-28 — `Under the Moonlight`; Tsukuyomi cleared; Four Lords reported done; 530h 11m playtime.
-- **Latest reaction:** Yotsuyu's arc and Tsukuyomi brought Stormblood very close to Heavensward in preference; Shadowbringers is a blind playthrough.
+- **Latest checkpoint:** 2026-12-05 — `The Syrcus Trench` next; 555h 46m playtime.
+- **Latest reaction:** Ishgard feels like home; Shadowbringers opening cinematic was extremely exciting, especially DRK and Thancred's GNB appearance. Blind playthrough; strict spoiler boundary.
 
 ## Update Rules
 
