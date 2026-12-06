@@ -6,9 +6,9 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 
 - **Current era:** Shadowbringers (5.0), opening quest
 - **Current MSQ:** `The Syrcus Trench` (level 70), next quest reported 2026-12-05; not yet completed.
-- **Last progression check-in:** 2026-12-05 (America/Chicago; exact check-in time unavailable).
+- **Last progression check-in:** 2026-12-06 (America/Chicago; latest roster report 10:47 CST).
 - **Cumulative playtime:** **23 days, 3 hours, 46 minutes (555h 46m)**, screenshot 2026-12-05; +25h 35m since 2026-11-28; includes possible AFK and side content.
-- **Last character/gear check-in:** 2026-12-05: GNB 72 equipped, RPR 74, AST 65, PCT 80; last confirmed item levels GNB i400 and RPR i365 (2026-11-17), no new reliable item level reading.
+- **Last character/gear check-in:** 2026-12-06: GNB 72, RPR 74, AST 66; PCT 80 last confirmed 2026-12-05. Last confirmed item levels GNB i400 and RPR i365 (2026-11-17).
 - **Patch status:** Stormblood 4.0–4.56 complete; Shadowbringers 5.0 beginning.
 - **Base Heavensward (3.0):** Complete
 - **Dragonsong War resolution:** Complete
@@ -19,7 +19,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 
 - **Crystal Tower trilogy:** Complete per prior user progression reports.
 - **The Ghimlyt Dark:** MSQ prerequisite cleared by progression to 5.0.
-- **2026-12-05 cleanup audit:** No outstanding major normal raid/alliance raid series identified. Kugane Castle, Pharos Sirius (Hard), and The Great Hunt clear status remain unverified; Kugane Ohashi elective; Binding Coil deferred. Precious Reclamation remains deferred.
+- **2026-12-05 cleanup audit:** No outstanding major normal raid/alliance raid series identified. Kugane Castle and The Great Hunt confirmed cleared; Pharos Sirius (Hard) clear status remains unverified; Kugane Ohashi elective; Binding Coil deferred. Precious Reclamation remains deferred.
 
 ### Completed
 
@@ -39,6 +39,13 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Pharos Sirius (Hard)** — prior backlog; current completion not verified (all *currently unlocked* dungeons are cleared, per 2026-11-14 user update)
 - **Warring Triad normal trials: COMPLETE** — Sephirot, Sophia and Zurvan, explicitly reconfirmed 2026-11-14. Extreme versions remain optional, not a priority.
 - Binding Coil is intended as a later unsynced/story clear rather than a Duty Finder grind.
+
+## Shadowbringers Leveling Plan (2026-12-06)
+
+- **Phase 1:** Gunbreaker 72, Reaper 74, Astrologian 66; level each to 80.
+- **Phase 2:** Once phase 1 reaches 80, planned rotation is Dark Knight 63, Machinist 70, Sage 70 (levels last confirmed 2026-12-05).
+- **Immediate preparation:** Reaper and Astrologian job quests; completion not confirmed. AST needs level 70 for Shadowbringers MSQ duties. Keep MSQ moving; no mandatory DRK leveling detour.
+- Kugane Castle and The Great Hunt normal explicitly confirmed complete after December 5 audit; Extreme clear not inferred. This supersedes older uncertainty in historical entries.
 
 ## Gear / Level-Cap Strategy
 
@@ -96,7 +103,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Log:** `PROGRESSION_LOG.md`, started 2026-10-22; timestamps use America/Chicago.
 - **Goal:** Catch up for Evercold in January 2027; calibrate the forecast from periodic check-ins.
 - **Baseline:** Kugane, offered MSQ `Where the Streets Are Paved with Koban`; GNB 65 / i270. No measured active-playtime rate yet.
-- **Latest checkpoint:** 2026-12-05 — `The Syrcus Trench` next; 555h 46m playtime.
+- **Latest checkpoint:** 2026-12-06 — `The Syrcus Trench` remains last reported MSQ; AST 66; last playtime 555h 46m (2026-12-05).
 - **Latest reaction:** Ishgard feels like home; Shadowbringers opening cinematic was extremely exciting, especially DRK and Thancred's GNB appearance. Blind playthrough; strict spoiler boundary.
 
 ## Update Rules
