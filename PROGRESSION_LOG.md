@@ -152,3 +152,13 @@ This chronological log tracks Aaron's reported progression toward catching up fo
 - **Roster:** PLD 63, WAR 57, DRK 63, GNB 72, CNJ 9, SCH 62, AST 65, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 74, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 62, RDM 50, PCT 80, BLU 0. GNB equipped; no new reliable item level. AST +1; PCT unlocked at 80 since prior snapshot.
 - **Preferences/reaction:** PCT leading caster candidate after The Burn, with motif and weapon aesthetic reservations; SMN hard no. Ishgard feels like home. Shadowbringers cinematic renewed DRK interest and excitement about Thancred's GNB appearance. Blind playthrough, strict spoiler boundary.
 - **Cleanup:** No major outstanding normal raid/alliance raid series identified. Verify Kugane Castle, Pharos Sirius (Hard), The Great Hunt clear status; Kugane Ohashi elective, Binding Coil and Precious Reclamation deferred. Continue MSQ; later complete one Shadowbringers role quest chain as required. No revised forecast from mixed logged-in time alone.
+
+## 2026-12-06 — Shadowbringers leveling roster and cleanup corrections
+
+- **Date:** 2026-12-06, America/Chicago; roster message at 10:47 CST (UTC−06:00).
+- **MSQ:** `The Syrcus Trench` remains the last reported quest; no newer MSQ completion claimed.
+- **Combat cleanup:** Kugane Castle and The Great Hunt (normal) explicitly confirmed complete. Pharos Sirius (Hard) remains unverified; Kugane Ohashi elective; no Extreme clear inferred.
+- **Phase 1:** GNB 72, RPR 74, AST 66, all targeting level 80. AST +1 since December 5.
+- **Phase 2:** After phase 1 reaches 80, switch to DRK 63, MCH 70, SGE 70 (last known levels). PCT already 80, parked for now.
+- **Immediate activity:** Reaper and Astrologian job quests planned/in progress; no completion assumed.
+- **Playtime/gear:** No new measurements; retain 555h 46m from December 5 and previously confirmed item levels. No revised catch-up forecast.
