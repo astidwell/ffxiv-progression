@@ -4,7 +4,7 @@ This file tracks Aaron's evolving job preferences, playstyle, and current conten
 
 ## Current Combat Job Levels
 
-Roster screenshot from **2026-12-05**. Item levels are last confirmed 2026-11-17, not new readings:
+Roster screenshot from **2026-12-05**, with AST level updated by user on **2026-12-06**. Item levels are last confirmed 2026-11-17, not new readings:
 
 ### Tanks
 - Paladin — **63**
@@ -15,7 +15,7 @@ Roster screenshot from **2026-12-05**. Item levels are last confirmed 2026-11-17
 ### Healers
 - Conjurer — **9**
 - Scholar — **62**
-- Astrologian — **65**
+- Astrologian — **66**
 - Sage — **70**
 
 ### Melee DPS
@@ -38,6 +38,13 @@ Roster screenshot from **2026-12-05**. Item levels are last confirmed 2026-11-17
 - Red Mage — **50**
 - Pictomancer — **80**
 - Blue Mage — **0**
+
+## Active Shadowbringers Leveling Rotation (2026-12-06)
+
+- **Phase 1 — to level 80:** GNB 72 (tank), RPR 74 (melee DPS), AST 66 (healer).
+- **Phase 2 — after phase 1 reaches 80:** DRK 63, MCH 70, SGE 70 (last confirmed levels December 5); planned rotation, not yet active.
+- PCT 80 remains the leading caster candidate, parked for now. This rotation is a leveling plan, not a permanent-main decision.
+- Immediate focus: RPR and AST job quests; no completion or new action unlock inferred.
 
 ## Core Playstyle
 
@@ -148,7 +155,7 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 
 #### Astrologian
 
-- Current level: **65**.
+- Current level: **66**.
 - Established favorite healer.
 - Enjoys HoTs, buffs, dynamic healing, and clutch recovery situations.
 - Healing is memorable because messy pulls create stories rather than just rotations.
