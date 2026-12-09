@@ -162,3 +162,12 @@ This chronological log tracks Aaron's reported progression toward catching up fo
 - **Phase 2:** After phase 1 reaches 80, switch to DRK 63, MCH 70, SGE 70 (last known levels). PCT already 80, parked for now.
 - **Immediate activity:** Reaper and Astrologian job quests planned/in progress; no completion assumed.
 - **Playtime/gear:** No new measurements; retain 555h 46m from December 5 and previously confirmed item levels. No revised catch-up forecast.
+
+## 2026-12-09 — Astrologian reaches 70
+
+- **Date:** 2026-12-09, America/Chicago; roster screenshot shared around 14:45 CST.
+- **Milestone:** AST 70 / i280, +4 levels since December 6. All other displayed combat job levels unchanged; full roster verified in JOBS.md.
+- **Phase 1:** GNB 72, RPR 74, AST 70; all targeting 80. Phase 2 remains DRK 63, MCH 70, SGE 70.
+- **Healing experience (December 8):** Enjoyed double AST in King Thordan, coordinating staggered HoTs and Divination without communication, prioritizing buffs and DPS without single-target heals; proactive healing felt like Scholar.
+- **Next gear priority:** Augmented Scaevan Healing i400 recommended for AST/SGE; purchase and job quest completion not confirmed.
+- **MSQ/playtime:** No new readings; retain The Syrcus Trench as last reported quest and 555h 46m cumulative playtime from December 5. No revised pace forecast.
