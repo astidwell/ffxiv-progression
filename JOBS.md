@@ -4,7 +4,7 @@ This file tracks Aaron's evolving job preferences, playstyle, and current conten
 
 ## Current Combat Job Levels
 
-Roster screenshot from **2026-12-05**, with AST level updated by user on **2026-12-06**. Item levels are last confirmed 2026-11-17, not new readings:
+Roster screenshot from **2026-12-09**. AST i280 confirmed in this screenshot; GNB and RPR item levels remain last confirmed 2026-11-17:
 
 ### Tanks
 - Paladin — **63**
@@ -15,7 +15,7 @@ Roster screenshot from **2026-12-05**, with AST level updated by user on **2026-
 ### Healers
 - Conjurer — **9**
 - Scholar — **62**
-- Astrologian — **66**
+- Astrologian — **70** (i280)
 - Sage — **70**
 
 ### Melee DPS
@@ -39,9 +39,9 @@ Roster screenshot from **2026-12-05**, with AST level updated by user on **2026-
 - Pictomancer — **80**
 - Blue Mage — **0**
 
-## Active Shadowbringers Leveling Rotation (2026-12-06)
+## Active Shadowbringers Leveling Rotation (2026-12-09)
 
-- **Phase 1 — to level 80:** GNB 72 (tank), RPR 74 (melee DPS), AST 66 (healer).
+- **Phase 1 — to level 80:** GNB 72 (tank), RPR 74 (melee DPS), AST 70 (healer).
 - **Phase 2 — after phase 1 reaches 80:** DRK 63, MCH 70, SGE 70 (last confirmed levels December 5); planned rotation, not yet active.
 - PCT 80 remains the leading caster candidate, parked for now. This rotation is a leveling plan, not a permanent-main decision.
 - Immediate focus: RPR and AST job quests; no completion or new action unlock inferred.
@@ -155,7 +155,9 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 
 #### Astrologian
 
-- Current level: **66**.
+- Current level: **70**, i280 (2026-12-09).
+- 2026-12-08: Enjoyed a double-AST King Thordan trial; silently coordinated staggered Aspected Helios and Divination, opposite draws, buffs and DPS, with no single-target healing needed. Proactive HoTs felt reminiscent of Scholar. No permanent healer preference change established.
+- Next gear target: Augmented Scaevan Healing i400, shared with Sage; purchase and level-70 job quest completion not confirmed.
 - Established favorite healer.
 - Enjoys HoTs, buffs, dynamic healing, and clutch recovery situations.
 - Healing is memorable because messy pulls create stories rather than just rotations.
