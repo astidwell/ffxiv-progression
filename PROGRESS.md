@@ -6,9 +6,9 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 
 - **Current era:** Shadowbringers (5.0), opening quest
 - **Current MSQ:** `The Syrcus Trench` (level 70), next quest reported 2026-12-05; not yet completed.
-- **Last progression check-in:** 2026-12-09 (America/Chicago; roster screenshot).
-- **Cumulative playtime:** **23 days, 3 hours, 46 minutes (555h 46m)**, screenshot 2026-12-05; +25h 35m since 2026-11-28; includes possible AFK and side content.
-- **Last character/gear check-in:** 2026-12-09: GNB 72, RPR 74, AST 70 / i280, PCT 80; full roster confirmed in JOBS.md. Last confirmed item levels GNB i400 and RPR i365 (2026-11-17).
+- **Last progression check-in:** 2026-12-12 (America/Chicago; roster, gear and playtime screenshots).
+- **Cumulative playtime:** **23 days, 15 hours, 58 minutes (567h 58m)**, screenshot 2026-12-12; +12h 12m since 2026-12-05; includes possible AFK and side content.
+- **Last character/gear check-in:** 2026-12-12: SGE 70 / i380 equipped; roster unchanged (GNB 72, RPR 74, AST 70, PCT 80, see JOBS.md). AST i280 last confirmed 2026-12-09; GNB i400 and RPR i365 last confirmed 2026-11-17.
 - **Patch status:** Stormblood 4.0–4.56 complete; Shadowbringers 5.0 beginning.
 - **Base Heavensward (3.0):** Complete
 - **Dragonsong War resolution:** Complete
@@ -40,11 +40,11 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Warring Triad normal trials: COMPLETE** — Sephirot, Sophia and Zurvan, explicitly reconfirmed 2026-11-14. Extreme versions remain optional, not a priority.
 - Binding Coil is intended as a later unsynced/story clear rather than a Duty Finder grind.
 
-## Shadowbringers Leveling Plan (2026-12-09)
+## Shadowbringers Leveling Plan (2026-12-12)
 
 - **Phase 1:** Gunbreaker 72, Reaper 74, Astrologian 70; level each to 80.
 - **Phase 2:** Once phase 1 reaches 80, planned rotation is Dark Knight 63, Machinist 70, Sage 70 (levels last confirmed 2026-12-05).
-- **Immediate preparation:** Reaper and Astrologian job quests; completion not confirmed. AST has reached level 70; prioritize Augmented Scaevan Healing i400 gear, shared with Sage (purchase not confirmed). Keep MSQ moving; no mandatory DRK leveling detour.
+- **Immediate preparation:** SGE now i380; healing gear is mostly ready per Aaron. Finish i400 upgrades opportunistically; exact individual purchases, AST equipped item level and job quest completion not confirmed. Byte recommends GNB for the opening and SGE for early leveling as an alternative to AST; no confirmed rotation change. Keep MSQ moving; no mandatory DRK leveling detour.
 - Kugane Castle and The Great Hunt normal explicitly confirmed complete after December 5 audit; Extreme clear not inferred. This supersedes older uncertainty in historical entries.
 
 ## Gear / Level-Cap Strategy
@@ -103,7 +103,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Log:** `PROGRESSION_LOG.md`, started 2026-10-22; timestamps use America/Chicago.
 - **Goal:** Catch up for Evercold in January 2027; calibrate the forecast from periodic check-ins.
 - **Baseline:** Kugane, offered MSQ `Where the Streets Are Paved with Koban`; GNB 65 / i270. No measured active-playtime rate yet.
-- **Latest checkpoint:** 2026-12-09 — `The Syrcus Trench` remains last reported MSQ; AST 70 / i280; last playtime 555h 46m (2026-12-05).
+- **Latest checkpoint:** 2026-12-12 — ready to begin Shadowbringers; The Syrcus Trench remains last named MSQ; SGE 70 / i380; cumulative playtime 567h 58m.
 - **Latest reaction:** Ishgard feels like home; Shadowbringers opening cinematic was extremely exciting, especially DRK and Thancred's GNB appearance. Blind playthrough; strict spoiler boundary.
 
 ## Update Rules
