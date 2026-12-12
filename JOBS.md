@@ -4,7 +4,7 @@ This file tracks Aaron's evolving job preferences, playstyle, and current conten
 
 ## Current Combat Job Levels
 
-Roster screenshot from **2026-12-09**. AST i280 confirmed in this screenshot; GNB and RPR item levels remain last confirmed 2026-11-17:
+Roster screenshot from **2026-12-12**. SGE i380 confirmed equipped; AST i280 last confirmed 2026-12-09, GNB and RPR item levels last confirmed 2026-11-17:
 
 ### Tanks
 - Paladin — **63**
@@ -16,7 +16,7 @@ Roster screenshot from **2026-12-09**. AST i280 confirmed in this screenshot; GN
 - Conjurer — **9**
 - Scholar — **62**
 - Astrologian — **70** (i280)
-- Sage — **70**
+- Sage — **70** (i380)
 
 ### Melee DPS
 - Monk — **35**
@@ -39,12 +39,12 @@ Roster screenshot from **2026-12-09**. AST i280 confirmed in this screenshot; GN
 - Pictomancer — **80**
 - Blue Mage — **0**
 
-## Active Shadowbringers Leveling Rotation (2026-12-09)
+## Active Shadowbringers Leveling Rotation (2026-12-12)
 
 - **Phase 1 — to level 80:** GNB 72 (tank), RPR 74 (melee DPS), AST 70 (healer).
 - **Phase 2 — after phase 1 reaches 80:** DRK 63, MCH 70, SGE 70 (last confirmed levels December 5); planned rotation, not yet active.
 - PCT 80 remains the leading caster candidate, parked for now. This rotation is a leveling plan, not a permanent-main decision.
-- Immediate focus: RPR and AST job quests; no completion or new action unlock inferred.
+- Immediate focus: begin Shadowbringers; SGE is now mostly geared (i380), making it a viable early leveling alternative. Byte recommends GNB for opening, then SGE for early leveling; Aaron has not confirmed a change to the existing two-phase rotation. RPR/AST job quest completion remains unverified.
 
 ## Core Playstyle
 
