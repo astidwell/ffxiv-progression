@@ -171,3 +171,12 @@ This chronological log tracks Aaron's reported progression toward catching up fo
 - **Healing experience (December 8):** Enjoyed double AST in King Thordan, coordinating staggered HoTs and Divination without communication, prioritizing buffs and DPS without single-target heals; proactive healing felt like Scholar.
 - **Next gear priority:** Augmented Scaevan Healing i400 recommended for AST/SGE; purchase and job quest completion not confirmed.
 - **MSQ/playtime:** No new readings; retain The Syrcus Trench as last reported quest and 555h 46m cumulative playtime from December 5. No revised pace forecast.
+
+## 2026-12-12 — Shadowbringers launch-day check-in (personal playthrough)
+
+- **Date:** 2026-12-12, 11:10 CST (UTC−06:00), America/Chicago.
+- **MSQ:** Aaron is ready to start Shadowbringers. `The Syrcus Trench` remains the last named quest; no later quest completion inferred.
+- **Gear:** Sage 70 / i380 equipped, healer mostly geared per Aaron. Shared healing gear can benefit AST; its equipped item level was not shown. Individual gear purchases and job quest completion unverified.
+- **Roster:** All displayed levels unchanged since December 9: PLD 63, WAR 57, DRK 63, GNB 72, CNJ 9, SCH 62, AST 70, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 74, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 62, RDM 50, PCT 80, BLU 0.
+- **Playtime:** 23d 15h 58m = 567h 58m; +12h 12m since December 5 (555h 46m). Logged-in time, including possible AFK and side content; no revised MSQ pace forecast.
+- **Recommendation:** GNB for opening, SGE for early leveling; existing GNB/RPR/AST phase 1 and DRK/MCH/SGE phase 2 remain planned until Aaron confirms a change. Continue MSQ spoiler-free.
