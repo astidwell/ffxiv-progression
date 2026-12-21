@@ -4,18 +4,18 @@ This file tracks Aaron's evolving job preferences, playstyle, and current conten
 
 ## Current Combat Job Levels
 
-Roster screenshot from **2026-12-12**. SGE i380 confirmed equipped; AST i280 last confirmed 2026-12-09, GNB and RPR item levels last confirmed 2026-11-17:
+Roster screenshot from **2026-12-21**. No new item levels supplied; SGE i380 last confirmed 2026-12-12, AST i280 on 2026-12-09, GNB and RPR item levels on 2026-11-17:
 
 ### Tanks
 - Paladin — **63**
 - Warrior — **57**
 - Dark Knight — **63**
-- Gunbreaker — **72** (i400)
+- Gunbreaker — **73** (last known i400)
 
 ### Healers
 - Conjurer — **9**
 - Scholar — **62**
-- Astrologian — **70** (i280)
+- Astrologian — **73** (last known i280)
 - Sage — **70** (i380)
 
 ### Melee DPS
@@ -39,9 +39,9 @@ Roster screenshot from **2026-12-12**. SGE i380 confirmed equipped; AST i280 las
 - Pictomancer — **80**
 - Blue Mage — **0**
 
-## Active Shadowbringers Leveling Rotation (2026-12-12)
+## Active Shadowbringers Leveling Rotation (2026-12-21)
 
-- **Phase 1 — to level 80:** GNB 72 (tank), RPR 74 (melee DPS), AST 70 (healer).
+- **Phase 1 — to level 80:** GNB 73 (tank), RPR 74 (melee DPS), AST 73 (healer).
 - **Phase 2 — after phase 1 reaches 80:** DRK 63, MCH 70, SGE 70 (last confirmed levels December 5); planned rotation, not yet active.
 - PCT 80 remains the leading caster candidate, parked for now. This rotation is a leveling plan, not a permanent-main decision.
 - Immediate focus: begin Shadowbringers; SGE is now mostly geared (i380), making it a viable early leveling alternative. Byte recommends GNB for opening, then SGE for early leveling; Aaron has not confirmed a change to the existing two-phase rotation. RPR/AST job quest completion remains unverified.
@@ -84,7 +84,7 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 #### Gunbreaker
 
 - Major favorite after initially getting a weaker first impression.
-- Current level: **72**, i400.
+- Current level: **73**, last known i400.
 - Current appeal is the **DPS-like burst-window structure**, cartridge flow, and busy technical feel, plus meaningful encounter responsibility as main tank. Continuation especially clicked at level 70.
 - Aaron has compared its complexity favorably to MCH.
 - Wicked Talon / later burst-style attacks strongly fit Aaron's preference for obvious payoff.
@@ -155,7 +155,7 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 
 #### Astrologian
 
-- Current level: **70**, i280 (2026-12-09).
+- Current level: **73**, last known i280 (2026-12-09).
 - 2026-12-08: Enjoyed a double-AST King Thordan trial; silently coordinated staggered Aspected Helios and Divination, opposite draws, buffs and DPS, with no single-target healing needed. Proactive HoTs felt reminiscent of Scholar. No permanent healer preference change established.
 - Next gear target: Augmented Scaevan Healing i400, shared with Sage; purchase and level-70 job quest completion not confirmed.
 - Established favorite healer.
