@@ -8,7 +8,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Current MSQs:** `City of Final Pleasures` (Alphinaud branch; in progress) and `Tears on the Sand` (Alisaie branch; final Ocular turn-in pending), both level 70, screenshot 2026-12-21.
 - **Last progression check-in:** 2026-12-21 (America/Chicago; MSQ/quest tracker screenshot).
 - **Cumulative playtime:** **23 days, 15 hours, 58 minutes (567h 58m)**, screenshot 2026-12-12; +12h 12m since 2026-12-05; includes possible AFK and side content.
-- **Last character/gear check-in:** 2026-12-12: SGE 70 / i380 equipped; roster unchanged (GNB 72, RPR 74, AST 70, PCT 80, see JOBS.md). AST i280 last confirmed 2026-12-09; GNB i400 and RPR i365 last confirmed 2026-11-17.
+- **Last character check-in:** 2026-12-21: GNB 73 (+1), RPR 74, AST 73 (+3), PCT 80; remaining roster unchanged (see JOBS.md). No new item levels; SGE 70 / i380 last confirmed 2026-12-12, AST i280 2026-12-09, GNB i400 and RPR i365 2026-11-17.
 - **Patch status:** Stormblood 4.0–4.56 complete; Shadowbringers 5.0 beginning.
 - **Base Heavensward (3.0):** Complete
 - **Dragonsong War resolution:** Complete
@@ -42,7 +42,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 
 ## Shadowbringers Leveling Plan (2026-12-12)
 
-- **Phase 1:** Gunbreaker 72, Reaper 74, Astrologian 70; level each to 80.
+- **Phase 1 (updated 2026-12-21):** Gunbreaker 73, Reaper 74, Astrologian 73; level each to 80.
 - **Phase 2:** Once phase 1 reaches 80, planned rotation is Dark Knight 63, Machinist 70, Sage 70 (levels last confirmed 2026-12-05).
 - **Immediate preparation:** SGE now i380; healing gear is mostly ready per Aaron. Finish i400 upgrades opportunistically; exact individual purchases, AST equipped item level and job quest completion not confirmed. Byte recommends GNB for the opening and SGE for early leveling as an alternative to AST; no confirmed rotation change. Keep MSQ moving; no mandatory DRK leveling detour.
 - Kugane Castle and The Great Hunt normal explicitly confirmed complete after December 5 audit; Extreme clear not inferred. This supersedes older uncertainty in historical entries.
