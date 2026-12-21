@@ -189,3 +189,10 @@ This chronological log tracks Aaron's reported progression toward catching up fo
 - **Other active quests shown:** `Mind over Manor` (PCT 80), `Pirates of Shallow Water` (WAR 56; unlocks Raw Intuition), `The Widow and Her Love` (DRK 63); none confirmed complete.
 - **Playtime/roster:** No new measurements supplied; retain the 2026-12-12 snapshot (567h 58m logged in) and existing rotation. No revised pace forecast.
 - **Strategy:** Finish both MSQ branches, then continue; no recommended optional combat detour at this checkpoint. Keep job quests for their respective rotations. `Talos, Interrupted` is a low-priority crafting society prerequisite, not needed for MSQ or flying; no acceptance or completion inferred.
+
+## 2026-12-21 — Combat roster follow-up
+
+- **Date:** 2026-12-21, America/Chicago; exact check-in time unavailable.
+- **Roster:** PLD 63, WAR 57, DRK 63, GNB 73, CNJ 9, SCH 62, AST 73, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 74, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 62, RDM 50, PCT 80, BLU 0. GNB +1 and AST +3 since December 12; all others unchanged. No new item level or playtime reading supplied.
+- **MSQ:** No change reported from the earlier December 21 split-branch checkpoint.
+- **Strategy:** Retain phase 1 (GNB 73 / RPR 74 / AST 73) to 80; phase 2 unchanged. All four Shadowbringers role categories have eligible jobs; recommended pursuing all four eventually using GNB, AST, RPR and PCT, but no new user commitment or completion inferred. Existing jobs have level 80 individual epilogue quests after the corresponding role series, earlier job quests and base expansion MSQ are complete.
