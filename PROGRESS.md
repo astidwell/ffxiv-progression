@@ -4,9 +4,9 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 
 ## Main Scenario
 
-- **Current era:** Shadowbringers (5.0), opening quest
-- **Current MSQ:** `The Syrcus Trench` (level 70), next quest reported 2026-12-05; not yet completed.
-- **Last progression check-in:** 2026-12-12 (America/Chicago; roster, gear and playtime screenshots).
+- **Current era:** Shadowbringers (5.0), level 70 split opening MSQ branches
+- **Current MSQs:** `City of Final Pleasures` (Alphinaud branch; in progress) and `Tears on the Sand` (Alisaie branch; final Ocular turn-in pending), both level 70, screenshot 2026-12-21.
+- **Last progression check-in:** 2026-12-21 (America/Chicago; MSQ/quest tracker screenshot).
 - **Cumulative playtime:** **23 days, 15 hours, 58 minutes (567h 58m)**, screenshot 2026-12-12; +12h 12m since 2026-12-05; includes possible AFK and side content.
 - **Last character/gear check-in:** 2026-12-12: SGE 70 / i380 equipped; roster unchanged (GNB 72, RPR 74, AST 70, PCT 80, see JOBS.md). AST i280 last confirmed 2026-12-09; GNB i400 and RPR i365 last confirmed 2026-11-17.
 - **Patch status:** Stormblood 4.0–4.56 complete; Shadowbringers 5.0 beginning.
@@ -103,7 +103,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Log:** `PROGRESSION_LOG.md`, started 2026-10-22; timestamps use America/Chicago.
 - **Goal:** Catch up for Evercold in January 2027; calibrate the forecast from periodic check-ins.
 - **Baseline:** Kugane, offered MSQ `Where the Streets Are Paved with Koban`; GNB 65 / i270. No measured active-playtime rate yet.
-- **Latest checkpoint:** 2026-12-12 — ready to begin Shadowbringers; The Syrcus Trench remains last named MSQ; SGE 70 / i380; cumulative playtime 567h 58m.
+- **Latest checkpoint:** 2026-12-21 — `City of Final Pleasures` in progress and `Tears on the Sand` final turn-in pending; last gear/playtime snapshot remains SGE 70 / i380 and 567h 58m on 2026-12-12.
 - **Latest reaction:** Ishgard feels like home; Shadowbringers opening cinematic was extremely exciting, especially DRK and Thancred's GNB appearance. Blind playthrough; strict spoiler boundary.
 
 ## Update Rules
@@ -159,3 +159,12 @@ Only write changes back to this file when Aaron explicitly asks to **save, log, 
 - **Roster:** PLD 63, WAR 57, DRK 63, GNB 72, CNJ 9, SCH 62, AST 64, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 74, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 62, RDM 50, PCT 0, BLU 0. Changes since November 17: RPR +2, SCH/SMN +2 shared Arcanist levels, AST +1. No new item levels supplied.
 - **Reaction:** Tsukuyomi fight was great; Yotsuyu's tragic arc brought Stormblood very close to Heavensward in preference. Entering Shadowbringers completely blind; preserve spoiler boundary strictly.
 - **Strategy:** Continue remaining Stormblood MSQ; no confirmed outstanding priority optional combat chain. No revised catch-up forecast from mixed logged-in time alone.
+
+## 2026-12-21 — Early Shadowbringers split MSQ checkpoint
+
+- **Date:** 2026-12-21, America/Chicago; exact message time unavailable.
+- **MSQ:** Both level 70 opening branches active, patch 5.0. Alphinaud: `City of Final Pleasures`, objective "Wait at the designated location", in progress. Alisaie: `Tears on the Sand`, objective "Speak with Alisaie in the Ocular", green check shown; final turn-in not confirmed.
+- **Progress:** 15 of 106 base MSQs completed by prerequisite progression (approximately 14%); six quests including both current quests remain before the level 71 `The Lightwardens` dungeon quest becomes available. First dungeon not yet cleared. Role quests become available shortly thereafter.
+- **Other active quests shown:** `Mind over Manor` (PCT 80), `Pirates of Shallow Water` (WAR 56; unlocks Raw Intuition), `The Widow and Her Love` (DRK 63); none confirmed complete.
+- **Playtime/roster:** No new measurements supplied; retain the 2026-12-12 snapshot (567h 58m logged in) and existing rotation. No revised pace forecast.
+- **Strategy:** Finish both MSQ branches, then continue; no recommended optional combat detour at this checkpoint. Keep job quests for their respective rotations. `Talos, Interrupted` is a low-priority crafting society prerequisite, not needed for MSQ or flying; no acceptance or completion inferred.
