@@ -180,3 +180,12 @@ This chronological log tracks Aaron's reported progression toward catching up fo
 - **Roster:** All displayed levels unchanged since December 9: PLD 63, WAR 57, DRK 63, GNB 72, CNJ 9, SCH 62, AST 70, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 74, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 62, RDM 50, PCT 80, BLU 0.
 - **Playtime:** 23d 15h 58m = 567h 58m; +12h 12m since December 5 (555h 46m). Logged-in time, including possible AFK and side content; no revised MSQ pace forecast.
 - **Recommendation:** GNB for opening, SGE for early leveling; existing GNB/RPR/AST phase 1 and DRK/MCH/SGE phase 2 remain planned until Aaron confirms a change. Continue MSQ spoiler-free.
+
+## 2026-12-21 — Early Shadowbringers split MSQ checkpoint
+
+- **Date:** 2026-12-21, America/Chicago; exact message time unavailable.
+- **MSQ:** Both level 70 opening branches active, patch 5.0. Alphinaud: `City of Final Pleasures`, objective "Wait at the designated location", in progress. Alisaie: `Tears on the Sand`, objective "Speak with Alisaie in the Ocular", green check shown; final turn-in not confirmed.
+- **Progress:** 15 of 106 base MSQs completed by prerequisite progression (approximately 14%); six quests including both current quests remain before the level 71 `The Lightwardens` dungeon quest becomes available. First dungeon not yet cleared. Role quests become available shortly thereafter.
+- **Other active quests shown:** `Mind over Manor` (PCT 80), `Pirates of Shallow Water` (WAR 56; unlocks Raw Intuition), `The Widow and Her Love` (DRK 63); none confirmed complete.
+- **Playtime/roster:** No new measurements supplied; retain the 2026-12-12 snapshot (567h 58m logged in) and existing rotation. No revised pace forecast.
+- **Strategy:** Finish both MSQ branches, then continue; no recommended optional combat detour at this checkpoint. Keep job quests for their respective rotations. `Talos, Interrupted` is a low-priority crafting society prerequisite, not needed for MSQ or flying; no acceptance or completion inferred.
