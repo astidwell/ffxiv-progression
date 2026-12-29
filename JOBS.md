@@ -4,18 +4,18 @@ This file tracks Aaron's evolving job preferences, playstyle, and current conten
 
 ## Current Combat Job Levels
 
-Roster screenshot from **2026-12-21**. No new item levels supplied; SGE i380 last confirmed 2026-12-12, AST i280 on 2026-12-09, GNB and RPR item levels on 2026-11-17:
+Roster screenshot from **2026-12-29**. No new item levels supplied; SGE i380 last confirmed 2026-12-12, AST i280 on 2026-12-09, GNB and RPR item levels on 2026-11-17:
 
 ### Tanks
-- Paladin — **63**
+- Paladin — **68**
 - Warrior — **57**
 - Dark Knight — **63**
-- Gunbreaker — **73** (last known i400)
+- Gunbreaker — **75** (last known i400)
 
 ### Healers
 - Conjurer — **9**
-- Scholar — **62**
-- Astrologian — **73** (last known i280)
+- Scholar — **64**
+- Astrologian — **74** (last known i280)
 - Sage — **70** (i380)
 
 ### Melee DPS
@@ -23,7 +23,7 @@ Roster screenshot from **2026-12-21**. No new item levels supplied; SGE i380 las
 - Lancer — **0**
 - Ninja — **90** (job boost)
 - Samurai — **63**
-- Reaper — **74** (last known i365)
+- Reaper — **75** (last known i365)
 - Viper — **0**
 - Beastmaster — **0** (as displayed in the supplied character screen)
 
@@ -34,17 +34,17 @@ Roster screenshot from **2026-12-21**. No new item levels supplied; SGE i380 las
 
 ### Magical Ranged DPS
 - Thaumaturge — **4**
-- Summoner — **62**
+- Summoner — **64**
 - Red Mage — **50**
 - Pictomancer — **80**
 - Blue Mage — **0**
 
-## Active Shadowbringers Leveling Rotation (2026-12-21)
+## Active Shadowbringers Leveling Rotation (2026-12-29)
 
-- **Phase 1 — to level 80:** GNB 73 (tank), RPR 74 (melee DPS), AST 73 (healer).
+- **Phase 1 — to level 80:** GNB 75 (tank), RPR 75 (melee DPS), AST 74 (healer). PLD 68 is also actively being leveled; Aaron wants to eventually max all four tanks. The earlier role rotation remains a plan, not a restriction.
 - **Phase 2 — after phase 1 reaches 80:** DRK 63, MCH 70, SGE 70 (last confirmed levels December 5); planned rotation, not yet active.
 - PCT 80 remains the leading caster candidate, parked for now. This rotation is a leveling plan, not a permanent-main decision.
-- Immediate focus: begin Shadowbringers; SGE is now mostly geared (i380), making it a viable early leveling alternative. Byte recommends GNB for opening, then SGE for early leveling; Aaron has not confirmed a change to the existing two-phase rotation. RPR/AST job quest completion remains unverified.
+- Immediate focus: continue Shadowbringers MSQ; SGE is now mostly geared (i380), making it a viable early leveling alternative. Byte recommends GNB for opening, then SGE for early leveling; Aaron has not confirmed a change to the existing two-phase rotation. RPR/AST job quest completion remains unverified.
 
 ## Core Playstyle
 
@@ -84,11 +84,11 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 #### Gunbreaker
 
 - Major favorite after initially getting a weaker first impression.
-- Current level: **73**, last known i400.
+- Current level: **75**, last known i400.
 - Current appeal is the **DPS-like burst-window structure**, cartridge flow, and busy technical feel, plus meaningful encounter responsibility as main tank. Continuation especially clicked at level 70.
 - Aaron has compared its complexity favorably to MCH.
 - Wicked Talon / later burst-style attacks strongly fit Aaron's preference for obvious payoff.
-- DRK and GNB are currently the two preferred tanks.
+- DRK and GNB remain major favorites; PLD has now emerged as a serious additional contender.
 - Recent playtime has heavily favored **GNB + MCH**.
 
 #### Warrior
@@ -100,11 +100,11 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 
 #### Paladin
 
-- Current experiment rather than a favorite.
-- Current level: **63**.
-- Early GLA/PLD felt **slow and boring**.
-- Later holy-sword / giant-radiant-blade visuals and BG3-style Divine Smite fantasy renewed motivation to continue.
-- Now level 63; no updated gameplay verdict was supplied with the latest level snapshot.
+- **Strong new tank contender**, level **68** (2026-12-29).
+- Early GLA/PLD felt **slow and boring**; holy-sword / giant-radiant-blade visuals and BG3-style Divine Smite fantasy renewed motivation.
+- **Holy Spirit changed the entire feel of PLD.** Loves offensive magic, the ranged rotational damage/uptime, holy-knight identity and tactical flexibility; thinks the core identity should be accessible much earlier.
+- Enjoys Holy Bonk, self-heals, mitigation and the prospect of later magical burst; considering PLD as a main-tank candidate, but no permanent choice.
+- Level-68 job quest `Fade to Black Lotus` objective fulfilled in screenshot; actual turn-in not confirmed.
 
 ### Melee DPS
 
@@ -147,18 +147,19 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 
 #### Scholar
 
-- Current level: **62**.
-- November 19: returned to Scholar, currently enjoying it more than AST; appreciates both proactive mitigation and reactive recovery.
+- Current level: **64**.
+- November 19: returned to Scholar over AST; appreciates proactive mitigation and reactive recovery.
+- December 26: SCH feels dated beside AST; Art of War has weaker presentation, fairy passive heal feels underused. Still evaluating higher-level kit rather than abandoning the job.
 - Established favorite healer.
 - Enjoys proactive shields, mitigation, planning, and tactical payoff.
 - Scratches an "engineer" / encounter-solving itch.
 
 #### Astrologian
 
-- Current level: **73**, last known i280 (2026-12-09).
+- Current level: **74**, last known i280 (2026-12-09).
 - 2026-12-08: Enjoyed a double-AST King Thordan trial; silently coordinated staggered Aspected Helios and Divination, opposite draws, buffs and DPS, with no single-target healing needed. Proactive HoTs felt reminiscent of Scholar. No permanent healer preference change established.
 - Next gear target: Augmented Scaevan Healing i400, shared with Sage; purchase and level-70 job quest completion not confirmed.
-- Established favorite healer.
+- Established favorite healer; December 26 praised celestial Gravity and AST's stronger audiovisual identity compared with SCH. No permanent exclusive healer choice.
 - Enjoys HoTs, buffs, dynamic healing, and clutch recovery situations.
 - Healing is memorable because messy pulls create stories rather than just rotations.
 
@@ -170,13 +171,13 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 
 ### Future Jobs of Interest
 
-- **Reaper** — now unlocked and level **74**, last known i365; loves its priority/burst feel, avoiding rote 1-2-3 combos, visual impact and heavy attacks; ranks close to Samurai. Recently favored as an active MSQ/DPS job; plans to revisit Omega raids as RPR.
+- **Reaper** — now unlocked and level **75**, last known i365; loves its priority/burst feel, avoiding rote 1-2-3 combos, visual impact and heavy attacks; ranks close to Samurai. Recently favored as an active MSQ/DPS job; plans to revisit Omega raids as RPR.
 - **Viper** — expected to fit the desire for fast, close, continuous combat without NIN's mudra friction.
 - **Pictomancer** — unlocked, level **80**; leading caster candidate after enjoying The Burn on 2026-11-29. Strong audiovisual payoff and subtractive combo; dislikes long motif casts and paintbrush/easel aesthetic. SMN is a hard no; RDM remains meh; BLM possible later.
 
 ## Jobs That Did Not Click
 
-- **Summoner:** Explicit hard no (2026-11-29); level 62 shared with Scholar.
+- **Summoner:** Explicit hard no (2026-11-29); level 64 shared with Scholar.
 
 ### Red Mage
 
@@ -196,10 +197,10 @@ A useful shorthand is that Aaron likes jobs where the buttons **feel like they m
 ## Role Philosophy
 
 - Tanking has become a major focus; Aaron spent several recent play sessions mostly tanking.
-- **DRK + GNB** remain favored tanks; GNB is currently dominant and has become a main-tanking favorite.
+- **DRK + GNB** remain favored tanks, with PLD now a serious contender. GNB has become a main-tanking favorite.
 - **GNB + MCH** have dominated the most recent playtime, suggesting a strong preference for structured, mechanical burst loops with obvious payoff.
 - WAR is the likely "immortal unga bunga" alternate when leveled again.
-- PLD is being given a fair trial to see whether its later holy-knight identity overcomes the dull early levels.
+- PLD's trial succeeded: the magic kit made it fun. On December 29 Aaron said he wants to max all four tanks because all feel solid and enjoyable; tank gameplay competes with leveling DPS. This is a long-term goal, not a commitment to delay MSQ.
 - Aaron increasingly prefers main-tanking for encounter ownership and engagement, not merely faster queues or durability. DPS remains enjoyable for alternative perspectives and rotations.
 - Healing remains appealing for its improvisational / recovery gameplay even though tanks have recently dominated playtime.
 
@@ -212,6 +213,7 @@ Useful shorthand for recommendations:
 - **GNB** — technical / bursty violence
 - **MCH** — industrial violence
 - **WAR** — immortal unga bunga
+- **PLD** — divinely sanctioned violence / holy spellsword
 - **SCH** — tactical prevention
 - **AST** — dynamic support/recovery
 
