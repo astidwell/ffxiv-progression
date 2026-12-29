@@ -4,12 +4,12 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 
 ## Main Scenario
 
-- **Current era:** Shadowbringers (5.0), level 70 split opening MSQ branches
-- **Current MSQs:** `City of Final Pleasures` (Alphinaud branch; in progress) and `Tears on the Sand` (Alisaie branch; final Ocular turn-in pending), both level 70, screenshot 2026-12-21.
-- **Last progression check-in:** 2026-12-21 (America/Chicago; MSQ/quest tracker screenshot).
-- **Cumulative playtime:** **23 days, 15 hours, 58 minutes (567h 58m)**, screenshot 2026-12-12; +12h 12m since 2026-12-05; includes possible AFK and side content.
-- **Last character check-in:** 2026-12-21: GNB 73 (+1), RPR 74, AST 73 (+3), PCT 80; remaining roster unchanged (see JOBS.md). No new item levels; SGE 70 / i380 last confirmed 2026-12-12, AST i280 2026-12-09, GNB i400 and RPR i365 2026-11-17.
-- **Patch status:** Stormblood 4.0–4.56 complete; Shadowbringers 5.0 beginning.
+- **Current era:** Shadowbringers (5.0), early level 72 story.
+- **Current MSQ:** `The Oracle of Light`, level 72, quest #27 of 106; both opening branches complete, current quest completion unconfirmed. 26 of 106 base MSQs cleared (24.5%).
+- **Last progression check-in:** 2026-12-29 (America/Chicago; MSQ, job roster and playtime screenshots).
+- **Cumulative playtime:** **25 days, 13 hours, 22 minutes (613h 22m)**; +45h 24m since 2026-12-12; includes possible AFK and side content.
+- **Last character check-in:** 2026-12-29: PLD 68, GNB 75, RPR 75, AST 74, SCH/SMN 64; see JOBS.md for full roster. No new item levels; SGE 70 / i380 last confirmed 2026-12-12, AST i280 2026-12-09, GNB i400 and RPR i365 2026-11-17.
+- **Patch status:** Stormblood 4.0–4.56 complete; Shadowbringers 5.0 in progress.
 - **Base Heavensward (3.0):** Complete
 - **Dragonsong War resolution:** Complete
 - **Post-Heavensward:** Complete
@@ -23,6 +23,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 
 ### Completed
 
+- **Holminster Switch:** Cleared by MSQ prerequisite progression to `The Oracle of Light` (2026-12-29); job used unconfirmed.
 - **Omega: Deltascape (O1–O4) normal:** Complete, reported 2026-11-10.
 - **Omega: Sigmascape and Alphascape normal:** Complete, confirmed 2026-11-17.
 - **Return to Ivalice and Shadow of Mhach:** All three raids in each series complete, confirmed 2026-11-17.
@@ -42,7 +43,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 
 ## Shadowbringers Leveling Plan (2026-12-12)
 
-- **Phase 1 (updated 2026-12-21):** Gunbreaker 73, Reaper 74, Astrologian 73; level each to 80.
+- **Phase 1 (updated 2026-12-29):** Gunbreaker 75, Reaper 75, Astrologian 74; level each to 80. PLD 68 is an additional active tank; Aaron now wants to eventually max all four tanks, without a required detour or permanent main switch.
 - **Phase 2:** Once phase 1 reaches 80, planned rotation is Dark Knight 63, Machinist 70, Sage 70 (levels last confirmed 2026-12-05).
 - **Immediate preparation:** SGE now i380; healing gear is mostly ready per Aaron. Finish i400 upgrades opportunistically; exact individual purchases, AST equipped item level and job quest completion not confirmed. Byte recommends GNB for the opening and SGE for early leveling as an alternative to AST; no confirmed rotation change. Keep MSQ moving; no mandatory DRK leveling detour.
 - Kugane Castle and The Great Hunt normal explicitly confirmed complete after December 5 audit; Extreme clear not inferred. This supersedes older uncertainty in historical entries.
@@ -103,7 +104,7 @@ This file contains the current progression snapshot for **Violent Meditation**. 
 - **Log:** `PROGRESSION_LOG.md`, started 2026-10-22; timestamps use America/Chicago.
 - **Goal:** Catch up for Evercold in January 2027; calibrate the forecast from periodic check-ins.
 - **Baseline:** Kugane, offered MSQ `Where the Streets Are Paved with Koban`; GNB 65 / i270. No measured active-playtime rate yet.
-- **Latest checkpoint:** 2026-12-21 — `City of Final Pleasures` in progress and `Tears on the Sand` final turn-in pending; last gear/playtime snapshot remains SGE 70 / i380 and 567h 58m on 2026-12-12.
+- **Latest checkpoint:** 2026-12-29 — `The Oracle of Light` (level 72), 26/106 base MSQs complete; 613h 22m logged in. Last item-level snapshot remains SGE 70 / i380 on 2026-12-12.
 - **Latest reaction:** Ishgard feels like home; Shadowbringers opening cinematic was extremely exciting, especially DRK and Thancred's GNB appearance. Blind playthrough; strict spoiler boundary.
 
 ## Update Rules
@@ -168,3 +169,15 @@ Only write changes back to this file when Aaron explicitly asks to **save, log, 
 - **Other active quests shown:** `Mind over Manor` (PCT 80), `Pirates of Shallow Water` (WAR 56; unlocks Raw Intuition), `The Widow and Her Love` (DRK 63); none confirmed complete.
 - **Playtime/roster:** No new measurements supplied; retain the 2026-12-12 snapshot (567h 58m logged in) and existing rotation. No revised pace forecast.
 - **Strategy:** Finish both MSQ branches, then continue; no recommended optional combat detour at this checkpoint. Keep job quests for their respective rotations. `Talos, Interrupted` is a low-priority crafting society prerequisite, not needed for MSQ or flying; no acceptance or completion inferred.
+
+## 2026-12-29 — The Oracle of Light / tank roster checkpoint
+
+- **Date:** 2026-12-29, America/Chicago; exact check-in time unavailable.
+- **MSQ:** `The Oracle of Light`, level 72, patch 5.0, current quest displayed; completion not claimed. Both opening branches and the first required dungeon **Holminster Switch** are complete by prerequisite progression. 26 of 106 base MSQs completed (24.5%); current quest is #27; +11 completed since December 21. 80 base quests remain including the current quest. Next mandatory dungeon quest is #34 (seven quests including the current one beforehand); role quests are now available.
+- **Playtime:** Screenshot confirms **25d 13h 22m = 613h 22m**. **+45h 24m** since December 12 (567h 58m). This is cumulative logged-in time and includes possible AFK, roulettes, job leveling and other content; no reliable MSQ-only rate or revised completion forecast.
+- **Roster:** PLD 68, WAR 57, DRK 63, GNB 75, CNJ 9, SCH 64, AST 74, SGE 70, MNK 35, LNC 0, NIN 90 (boost), SAM 63, RPR 75, VPR 0, BST 0, ARC 0, MCH 70, DNC 60, THM 4, SMN 64, RDM 50, PCT 80, BLU 0. Since the December 21 roster: PLD +5, GNB +2, RPR +1, AST +1, SCH/SMN +2 shared Arcanist levels. No new item levels.
+- **Job quest:** PLD level-68 `Fade to Black Lotus` appears in the tracker, with chat confirming an objective fulfilled; final turn-in not established.
+- **Preference update:** PLD now clicks strongly with Holy Spirit, magical damage, ranged uptime and the spellsword/holy-knight identity; Aaron thinks its distinctive magic should unlock earlier. Interested in PLD as a potential main tank; wants to max all four tanks because all are enjoyable, but no permanent main chosen. Earlier GNB/RPR/AST progress continues; planned phase 2 not canceled. SCH feels dated and AST's audiovisual presentation is more appealing, but SCH is still being evaluated.
+- **Strategy:** Keep MSQ moving while enjoying tank roulettes and alternate jobs; level 70 PLD is a near-term shared-gear milestone, not a mandatory detour. No optional combat clear or role-quest completion inferred.
+
+Sources: [official MSQ level](https://na.finalfantasyxiv.com/lodestone/playguide/db/quest/13ec62831b9), [ordered quest list](https://ffxivdb.wiki/db/quests/main-scenario/shadowbringers), [base quest count](https://ffxiv.consolegameswiki.com/wiki/Shadowbringers_Main_Scenario_Quests), [official PLD quest](https://na.finalfantasyxiv.com/lodestone/playguide/db/quest/f810aba186d/).
